@@ -83,34 +83,7 @@ const Footer = () => {
                             negócios já confiam em nós.
                         </p>
 
-                        {/* App Download Buttons */}
-                        <div className="space-y-3">
-                            <motion.div
-                                whileHover={{ scale: 1.02 }}
-                                className="flex items-center bg-white/10 rounded-lg p-3 cursor-pointer hover:bg-white/20 transition-colors duration-200"
-                            >
-                                <div className="mr-3">
-                                    <Icon name="analytics" size={24} className="text-white" />
-                                </div>
-                                <div>
-                                    <div className="text-xs text-white/60">Baixe na</div>
-                                    <div className="font-semibold">App Store</div>
-                                </div>
-                            </motion.div>
 
-                            <motion.div
-                                whileHover={{ scale: 1.02 }}
-                                className="flex items-center bg-white/10 rounded-lg p-3 cursor-pointer hover:bg-white/20 transition-colors duration-200"
-                            >
-                                <div className="mr-3">
-                                    <Icon name="analytics" size={24} className="text-white" />
-                                </div>
-                                <div>
-                                    <div className="text-xs text-white/60">Disponível no</div>
-                                    <div className="font-semibold">Google Play</div>
-                                </div>
-                            </motion.div>
-                        </div>
                     </motion.div>
 
                     {/* Footer Links */}

@@ -82,7 +82,7 @@ const HeroSection = () => {
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 0.8 }}
-                        className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-3xl mx-auto"
+                        className="mt-16 mb-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-3xl mx-auto"
                     >
                         {[
                             { icon: "security", title: "100% Seguro", desc: "Onde a segurança se encontra com a inovação", bgColor: "from-brand-blue to-brand-blue/80" },

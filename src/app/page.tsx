@@ -43,15 +43,16 @@ export default function Home() {
                 "name": "ConfiaPay",
                 "alternateName": "ConfiaPay Instituição de Pagamento",
                 "url": "https://confiapay.com.br",
-                "logo": "https://confiapay.com.br/logo.png",
-                "description": "Máquina de pagamentos inteligente e segura. Aceite Pix, boleto e vendas pelo celular com dashboard completo.",
+                "logo": "https://confiapay.com.br/logo_confiapay.svg",
+                "description": "Fintech brasileira especializada em gestão de cartões corporativos, controle de despesas e soluções de pagamento para empresas.",
                 "serviceType": [
+                  "Gestão de Cartões Corporativos",
+                  "Controle de Despesas Empresariais",
                   "Máquina de Pagamentos",
-                  "Pix Instantâneo",
-                  "Boleto Bancário",
+                  "Pix Empresarial",
                   "Dashboard Financeiro",
-                  "QR Code Pix",
-                  "Vendas pelo Celular"
+                  "Maquininha Personalizada",
+                  "Soluções de Pagamento Corporativo"
                 ],
                 "areaServed": {
                   "@type": "Country",
@@ -78,7 +79,37 @@ export default function Home() {
                   "https://www.linkedin.com/company/confiapay",
                   "https://www.youtube.com/confiapay",
                   "https://www.facebook.com/confiapay"
-                ]
+                ],
+                "hasOfferCatalog": {
+                  "@type": "OfferCatalog",
+                  "name": "Soluções ConfiaPay",
+                  "itemListElement": [
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Gestão de Cartões Corporativos",
+                        "description": "Sistema completo de gestão de cartões corporativos com controle de despesas em tempo real"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Maquininha Personalizada",
+                        "description": "Maquininha de cartão personalizada com a marca da sua empresa"
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Pix Empresarial",
+                        "description": "Solução completa de Pix para empresas com QR Code e cobrança instantânea"
+                      }
+                    }
+                  ]
+                }
               },
               {
                 "@type": "Organization",
@@ -87,21 +118,25 @@ export default function Home() {
                 "foundingDate": "2020",
                 "numberOfEmployees": "500+",
                 "industry": "Financial Technology",
-                "keywords": "máquina de pagamentos, pix, boleto, dashboard, maquininha personalizada, vendas pelo celular, qr code",
+                "keywords": "fintech, gestão cartões corporativos, controle despesas, pagamentos empresariais, maquininha, pix",
                 "aggregateRating": {
                   "@type": "AggregateRating",
                   "ratingValue": "4.8",
                   "reviewCount": "50000",
                   "bestRating": "5",
                   "worstRating": "1"
-                }
+                },
+                "award": [
+                  "Melhor Fintech de Pagamentos 2023",
+                  "Top 100 Fintechs Brasileiras"
+                ]
               },
               {
                 "@type": "WebSite",
                 "@id": "https://confiapay.com.br/#website",
                 "url": "https://confiapay.com.br",
-                "name": "ConfiaPay - Sua Máquina de Pagamentos Inteligente",
-                "description": "Aceite pagamentos com a ConfiaPay. Pix instantâneo, boleto bancário e maquininha personalizada para seu negócio.",
+                "name": "ConfiaPay - Fintech de Gestão de Cartões e Pagamentos Corporativos",
+                "description": "Fintech especializada em gestão de cartões corporativos e controle de despesas empresariais.",
                 "publisher": {
                   "@id": "https://confiapay.com.br/#organization"
                 },
@@ -113,6 +148,17 @@ export default function Home() {
                       "urlTemplate": "https://confiapay.com.br/search?q={search_term_string}"
                     },
                     "query-input": "required name=search_term_string"
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://confiapay.com.br"
                   }
                 ]
               }
