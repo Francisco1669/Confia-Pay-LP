@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat+Alternates:wght@600&family=Poppins:wght@400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Configuração base */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: rgb(var(--foreground-rgb));
+    background: linear-gradient(to bottom,
+            transparent,
+            rgb(var(--background-end-rgb))) rgb(var(--background-start-rgb));
+}
+
+:root {
+    --foreground-rgb: 51, 51, 51;
+    --background-start-rgb: 255, 255, 255;
+    --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --foreground-rgb: 255, 255, 255;
+        --background-start-rgb: 0, 0, 0;
+        --background-end-rgb: 0, 0, 0;
+    }
+}
+
+/* Smooth scroll offset para navbar fixa */
+section {
+    scroll-margin-top: 120px;
+}
+
+/* Estilo para inputs e formulários futuros */
+input,
+textarea,
+select {
+    @apply transition-all duration-200;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    @apply outline-none ring-2 ring-brand-green/20 border-brand-green;
+}
+
+/* Loading state para elementos */
+.loading {
+    @apply animate-pulse;
+}
+
+/* Gradientes customizados */
+.gradient-brand {
+    background: linear-gradient(135deg, #00A987 0%, #005073 100%);
+}
+
+.gradient-light {
+    background: linear-gradient(135deg, #F0F2F5 0%, #ffffff 100%);
+}
+
+/* Shadows customizadas */
+.shadow-brand {
+    box-shadow: 0 10px 25px rgba(0, 169, 135, 0.15);
+}
+
+.shadow-brand-blue {
+    box-shadow: 0 10px 25px rgba(0, 80, 115, 0.15);
+}
+
+/* Animações customizadas */
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fadeInUp {
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Scrollbar customizada */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00A987;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #005073;
+}
+
+/* Estilo para selection */
+::selection {
+    background-color: #00A987;
+    color: white;
+}
+
+/* Container responsivo */
+.container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8;
+    max-width: 1200px;
+}
+
+/* Botões customizados */
+.btn-primary {
+    @apply bg-brand-green text-white px-6 py-3 rounded-full font-semibold hover:bg-brand-green/90 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-105;
+}
+
+.btn-secondary {
+    @apply border-2 border-brand-blue text-brand-blue px-6 py-3 rounded-full font-semibold hover:bg-brand-blue hover:text-white transition-all duration-200;
+}
+
+/* Cards */
+.card {
+    @apply bg-white rounded-xl p-6 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300;
+}
+
+/* Text utilities */
+.text-balance {
+    text-wrap: balance;
+}
+
+/* Focus visible para acessibilidade */
+.focus-visible:focus {
+    @apply outline-none ring-2 ring-brand-green ring-offset-2;
+}
+
+/* Utilities para glassmorphism */
+.glass {
+    @apply bg-white/10 backdrop-blur-lg border border-white/20;
+}
+
+.glass-dark {
+    @apply bg-black/10 backdrop-blur-lg border border-black/20;
+}
